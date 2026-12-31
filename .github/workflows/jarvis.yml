@@ -8,7 +8,7 @@ jobs:
         with: {path: mine}
       - uses: actions/checkout@v4
         with: {repository: codeWithNitish01/OpenUltron, ref: android-v1.0.12-test, path: src}
-      - run: unzip -o mine/jarvis.zip -d src
+      - run: unzip -o mine/jarvis*.zip -d src
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: '17'}
       - uses: actions/setup-node@v4
